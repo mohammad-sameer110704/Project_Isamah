@@ -1,0 +1,43 @@
+body {
+    background-color: rgb(214, 133, 71)
+}
+
+button {
+    background-color: rgb(102, 183, 9);
+    color: black;
+}
+
+marquee {
+    color:wheat;
+    font-size: 25px;
+    font-style: cursive;
+    font-weight: bold;
+}
+.div_1,.div_2,.div_3{
+    margin-top: 20px;
+    height: 500px;
+    width: 360px;
+    border-radius: 20px;
+    border: 5px solid black;
+    box-shadow: 0px 0px 20px rgb(159, 148, 148);
+    display: inline-block;
+    overflow: hidden;
+    margin-right: 10px;
+    margin-left: 30px;    
+}
+.ab{
+    padding: 0px,0px,0px,10px;
+}
+.div_1_1, .div_2_2, .div_3_3 {
+    padding: 10px;
+}
+.div_btn{
+    padding: 0px 10px 5px 8px;
+    border-radius: 0px 20px 0px 20px;
+    background-color: seagreen;
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 2px 5px rgb(255, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
